@@ -105007,9 +105007,11 @@
           "Idle": false,
           "Rotate": false
         },
-        "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1572067872946262106/sprite-0254-0001.zip?ex=6afd05cc&is=6afbb44c&hm=3d6bf9142b9e6c3ae35fdf23c74239ae5d0149f8a68ae4de660fc24c1680055c&",
+        "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580026469701124208/sprite-0254-0001.zip?ex=6b19f9d1&is=6b18a851&hm=8e621bd25e05f3d189ead8b70623f3cf26025889e552177447932978e2e1b26e&",
         "sprite_modified": "2023-12-05 01:40:12.081460",
-        "sprite_pending": {},
+        "sprite_pending": {
+          "1580069129334034432": 764610870357131265
+        },
         "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1571913618834985142/sprite_recolor-0254-0001-0001.png?ex=6afc7623&is=6afb24a3&hm=63eb71b0bc4079195609cdd9abffc567407fcae4a928cb107b6ce1811e4c732f&",
         "sprite_required": true,
         "sprite_talk": {
@@ -227303,7 +227305,7 @@
       "Determined": false,
       "Teary-Eyed": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1565429671288508498/portrait-0635.png?ex=6ae4df7d&is=6ae38dfd&hm=5d4325f816b441355d6fbe513b78a9efd72c62fafdb4c331f13761f1a184f43a&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579985832528449756/portrait-0635.png?ex=6b19d3f9&is=6b188279&hm=9796472dfa0d038bd8004a2b1e5c99cbeb7c6a9a75b6f62b1fdd64a20c59b7d8&",
     "portrait_modified": "2026-03-11 03:38:48.140498",
     "portrait_pending": {},
     "portrait_recolor_link": "",
@@ -255207,7 +255209,7 @@
       "Charge": false,
       "Rotate": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1566875011577422005/sprite-0724.zip?ex=6aea2191&is=6ae8d011&hm=f9b523adecbee8b74903522ade2b87fa250663c9647ed7b2332f7a2d5a65a392&",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580071466291040337/sprite-0724.zip?ex=6b1a23b9&is=6b18d239&hm=16dab1abb397ba5f7718b76bbb10ecb163d95dccb7ed2cb66850388bad0f6fff&",
     "sprite_modified": "2022-06-15 19:18:36.135524",
     "sprite_pending": {},
     "sprite_recolor_link": "",
@@ -310103,7 +310105,7 @@
       "Pain": false,
       "Special0": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1533555036037058770/portrait-0920.png?ex=6a70e9ec&is=6a6f986c&hm=928f4255a7d5024809d6f30d3d221858b42bfd34565d21faca851b5c74324963&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580242807757607123/portrait-0920.png?ex=6b1ac34c&is=6b1971cc&hm=658afafc81be5fb838f43a466b1f52a06848b6a8bd074351031342889aaa9903&",
     "portrait_modified": "2026-04-07 20:52:52.672564",
     "portrait_pending": {},
     "portrait_recolor_link": "",
@@ -310137,7 +310139,7 @@
     "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1205468646969843752/sprite-0920.zip?ex=65d87b29&is=65c60629&hm=c031d527deab45afd90b6728d6f5a917a4cc1f72ab51d3d32abf3054d5790738&",
     "sprite_modified": "2024-02-09 11:02:01.690620",
     "sprite_pending": {},
-    "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1266423820445810729/sprite_recolor-0920-0000-0001.png?ex=66a51897&is=66a3c717&hm=8e3b39f54cbb0dc99ca5815b71ab05a04c54d2d5993b6d94ee52516c38407243&",
+    "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580243051346141194/sprite_recolor-0920-0000-0001.png?ex=6b1ac386&is=6b197206&hm=e517e7f143b632352945582f89764fb569f31189909d5b2efbdc437de3acb20d&",
     "sprite_required": true,
     "sprite_talk": {
       "710190644152369162": 1194342166139502682
