@@ -11638,9 +11638,7 @@
         },
         "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1564066890718904460/sprite-0025-0006.zip?ex=6adfea4d&is=6ade98cd&hm=e62115ba3e40ad7fb50414a119f280b3a9a897e374225a14f01a09f70623fbd6&",
         "sprite_modified": "2026-10-26 00:03:25.367401",
-        "sprite_pending": {
-          "1582198699558178939": 764610870357131265
-        },
+        "sprite_pending": {},
         "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1564068891972472862/sprite_recolor-0025-0006-0001.png?ex=6adfec2a&is=6ade9aaa&hm=50fd8d317292b38583ccfc03af2dc739344154f579d88bf64aca48512c7e57dd&",
         "sprite_required": true,
         "sprite_talk": {
@@ -12671,7 +12669,7 @@
     "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1574836024679465153/sprite-0025.zip?ex=6b0717d7&is=6b05c657&hm=720c637c32a5a95058704d962527ee95595570bbec8b52ba0aba7707b1c368c0&",
     "sprite_modified": "2021-11-20 20:44:46.758243",
     "sprite_pending": {},
-    "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1563350570222227546/sprite_recolor-0025-0000-0001.png?ex=6add4f2d&is=6adbfdad&hm=9d559eebf829ee1f6366b460c81e1cf3097ecef6364d859ff2300542bdd18401&",
+    "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1582729584246259872/sprite_recolor-0025-0000-0001.png?ex=6b23cf4a&is=6b227dca&hm=7e2b5819e51793eb25349c21bdc60f5d150a3858f35409a302317266eaa276d4&",
     "sprite_required": true,
     "sprite_talk": {}
   },
@@ -205863,7 +205861,7 @@
     "name": "Sewaddle",
     "past_work": [],
     "portrait_bounty": {
-      "2": 540
+      "2": 543
     },
     "portrait_complete": 1,
     "portrait_credit": {
